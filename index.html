@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TREX Games — Domina el juego</title>
+  <meta name="description" content="TREX Games, la mejor tienda de videojuegos del Perú. Ofertas, lanzamientos y catálogo completo para PC, Steam, Xbox, Nintendo y PlayStation.">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="topbar-promo">
+    <div class="container-xl">
+      <i class="bi bi-lightning-charge-fill"></i>
+      <span>HASTA 70% OFF — Ofertas de temporada, solo hasta el domingo</span>
+    </div>
+  </div>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-xl">
+
+        <button class="btn-icon d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Abrir menú">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <a class="brand" href="#inicio">
+          <span class="brand-mark">
+            <svg viewBox="0 0 48 48" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 34 C6 22 12 14 22 12 C20 14 19 17 20 20 C24 17 30 16 35 18 C39 19.5 42 23 42 28 L42 34 L37 34 L37 30 L33 34 L27 34 L27 29 L23 34 L13 34 L13 29 L9 34 Z" fill="currentColor"/>
+              <circle cx="32" cy="22" r="1.6" fill="#08120B"/>
+            </svg>
+          </span>
+          <span class="brand-text">TREX<span class="brand-text-light">Games</span></span>
+        </a>
+
+        <form class="search-form d-none d-md-flex" role="search">
+          <i class="bi bi-search"></i>
+          <input type="search" placeholder="Busca lo que quieras..." aria-label="Buscar juegos">
+          <button type="submit">Buscar</button>
+        </form>
+
+        <div class="header-actions">
+          <button class="btn-icon d-none d-sm-inline-flex" type="button" aria-label="Lista de deseados">
+            <i class="bi bi-heart"></i>
+          </button>
+          <button class="btn-icon" type="button" aria-label="Carrito de compras">
+            <i class="bi bi-cart3"></i>
+            <span class="badge-count">3</span>
+          </button>
+          <button class="btn-icon avatar-btn" type="button" aria-label="Mi cuenta">
+            <i class="bi bi-person-fill"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="subnav d-none d-lg-block">
+        <div class="container-xl">
+          <ul class="subnav-list">
+            <li><a href="#recorrer" class="active">Recorrer</a></li>
+            <li><a href="#oferta-del-dia">Oferta del día</a></li>
+            <li><a href="#recomendaciones">Recomendaciones</a></li>
+            <li><a href="#ofertas">Juegos baratos</a></li>
+            <li><a href="#deseados">Lista de deseados</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="mobile-search d-md-none">
+      <div class="container-fluid">
+        <form role="search" class="search-form">
+          <i class="bi bi-search"></i>
+          <input type="search" placeholder="Busca lo que quieras..." aria-label="Buscar juegos">
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header">
+      <span class="brand-text">TREX<span class="brand-text-light">Games</span></span>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="offcanvas-nav">
+        <li><a href="#recorrer"><i class="bi bi-compass"></i> Recorrer</a></li>
+        <li><a href="#recomendaciones"><i class="bi bi-stars"></i> Recomendaciones</a></li>
+        <li><a href="#ofertas"><i class="bi bi-tag"></i> Juegos baratos</a></li>
+        <li><a href="#deseados"><i class="bi bi-heart"></i> Lista de deseados</a></li>
+      </ul>
+      <hr>
+      <ul class="offcanvas-nav">
+        <li><a href="#"><i class="bi bi-person-circle"></i> Mi perfil</a></li>
+        <li><a href="#"><i class="bi bi-bag-check"></i> Mis compras</a></li>
+        <li><a href="#"><i class="bi bi-question-circle"></i> Centro de ayuda</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main id="inicio">
+
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <svg class="hero-trex" viewBox="0 0 200 200" aria-hidden="true">
+          <path d="M20 160 C20 120 40 90 70 80 C65 90 65 105 75 115 C95 100 130 95 155 105 C175 113 188 130 188 150 L188 160 L168 160 L168 145 L150 160 L120 160 L120 140 L100 160 L55 160 L55 140 L35 160 Z" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="container-xl hero-content">
+        <p class="eyebrow"><i class="bi bi-controller"></i> Tienda gamer #1 del Perú</p>
+        <h1>TREX GAMES</h1>
+        <p class="hero-tag">DOMINA EL JUEGO</p>
+        <p class="hero-desc">Los mejores precios en PC, Steam, Xbox, Nintendo y PlayStation. Lanzamientos, ofertas relámpago y el catálogo completo en un solo lugar.</p>
+        <div class="hero-cta">
+          <a href="#catalogo" class="btn btn-primary-trex">Ver catálogo</a>
+          <a href="#ofertas" class="btn btn-ghost-trex">Ver ofertas <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="deal-section" id="oferta-del-dia">
+      <div class="container-xl">
+        <div class="section-head">
+          <h2><i class="bi bi-fire text-accent"></i> Ofertas del Día</h2>
+        </div>
+        <div class="deal-card">
+          <div class="deal-info">
+            <h3 class="deal-title">Bundle Gamer Ultimate</h3>
+            <p class="deal-desc">Lleva 3 juegos y obtén <strong>30% de descuento</strong> en tu compra total.</p>
+            <div class="deal-countdown" id="dealCountdown" aria-label="Tiempo restante de la oferta">
+              <div class="countdown-block">
+                <span class="countdown-num" id="cdHours">23</span>
+                <span class="countdown-label">Horas</span>
+              </div>
+              <span class="countdown-sep">:</span>
+              <div class="countdown-block">
+                <span class="countdown-num" id="cdMinutes">58</span>
+                <span class="countdown-label">Min</span>
+              </div>
+              <span class="countdown-sep">:</span>
+              <div class="countdown-block">
+                <span class="countdown-num" id="cdSeconds">53</span>
+                <span class="countdown-label">Seg</span>
+              </div>
+            </div>
+          </div>
+          <a href="#catalogo" class="btn btn-primary-trex deal-cta">
+            <i class="bi bi-bag-check-fill"></i> Aprovechar Oferta
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar-section" id="recorrer">
+      <div class="container-xl">
+        <div class="toolbar">
+          <button class="filter-toggle d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#filterChips">
+            <i class="bi bi-sliders"></i> Filtros
+          </button>
+          <div class="filter-chips collapse d-lg-flex" id="filterChips">
+            <button class="chip active" data-filter="todas">Todas</button>
+            <button class="chip" data-filter="accion">Acción</button>
+            <button class="chip" data-filter="rpg">RPG</button>
+            <button class="chip" data-filter="fps">FPS</button>
+            <button class="chip" data-filter="aventura">Aventura</button>
+            <button class="chip" data-filter="battle-royale">Battle Royale</button>
+            <button class="chip" data-filter="sandbox">Sandbox</button>
+          </div>
+          <div class="platform-sort">
+            <div class="platform-chips d-none d-md-flex">
+              <button class="chip-outline active">Todos</button>
+              <button class="chip-outline">Steam</button>
+              <button class="chip-outline">Xbox</button>
+              <button class="chip-outline">Nintendo</button>
+              <button class="chip-outline">PC</button>
+              <button class="chip-outline">Multi</button>
+            </div>
+            <select class="sort-select" aria-label="Ordenar por">
+              <option>Relevancia</option>
+              <option>Precio: menor a mayor</option>
+              <option>Precio: mayor a menor</option>
+              <option>Mejor calificados</option>
+              <option>Más recientes</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="container-xl">
+        <div class="row g-3 g-lg-4" id="catalogGrid">
+        </div>
+        <div class="text-center mt-4 mt-lg-5">
+          <button class="btn btn-outline-trex" id="loadMoreBtn">
+            Cargar más juegos <i class="bi bi-chevron-down"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section alt-bg" id="recomendaciones">
+      <div class="container-xl">
+        <div class="section-head">
+          <h2><i class="bi bi-star-fill text-accent"></i> Mejor Valorados</h2>
+          <span class="section-sub">Por calificación de usuarios</span>
+        </div>
+        <div class="row g-3 g-lg-4" id="topRatedGrid"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="container-xl">
+        <div class="section-head">
+          <h2><i class="bi bi-graph-up-arrow text-accent"></i> En Tendencia</h2>
+          <span class="section-sub">Populares esta semana</span>
+        </div>
+        <div class="row g-3 g-lg-4" id="trendingGrid"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section alt-bg" id="ofertas">
+      <div class="container-xl">
+        <div class="offer-banner">
+          <div>
+            <h2>HASTA 70% OFF</h2>
+            <p>Solo hasta el domingo. Aprovecha antes que se acabe.</p>
+          </div>
+          <a href="#catalogo" class="btn btn-primary-trex">Explorar ofertas</a>
+        </div>
+
+        <div class="section-head mt-4 mt-lg-5">
+          <h2>Descuentos mayores al 50%</h2>
+        </div>
+        <div class="row g-3 g-lg-4" id="bigDiscountGrid"></div>
+
+        <div class="section-head mt-4 mt-lg-5">
+          <h2>Descuentos entre 20–50%</h2>
+        </div>
+        <div class="row g-3 g-lg-4" id="midDiscountGrid"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="deseados">
+      <div class="container-xl">
+        <div class="section-head">
+          <h2><i class="bi bi-heart-fill text-accent"></i> Mi Lista de Deseados</h2>
+        </div>
+        <div id="wishlistEmpty" class="wishlist-empty">
+          <i class="bi bi-heart"></i>
+          <p class="wishlist-title">Tu lista de deseos está vacía</p>
+          <p class="wishlist-sub">Agrega juegos haciendo clic en el corazón de cualquier juego del catálogo</p>
+          <a href="#catalogo" class="btn btn-primary-trex">Explorar catálogo</a>
+        </div>
+        <div class="row g-3 g-lg-4 d-none" id="wishlistGrid"></div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container-xl">
+        <div class="newsletter-box">
+          <div>
+            <h3>No te pierdas ninguna oferta</h3>
+            <p>Recibe alertas de descuentos y lanzamientos antes que nadie.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="tucorreo@ejemplo.com" required aria-label="Correo electrónico">
+            <button type="submit" class="btn btn-primary-trex">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row gy-4">
+        <div class="col-12 col-lg-4">
+          <a class="brand footer-brand" href="#inicio">
+            <span class="brand-mark">
+              <svg viewBox="0 0 48 48" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 34 C6 22 12 14 22 12 C20 14 19 17 20 20 C24 17 30 16 35 18 C39 19.5 42 23 42 28 L42 34 L37 34 L37 30 L33 34 L27 34 L27 29 L23 34 L13 34 L13 29 L9 34 Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="brand-text">TREX<span class="brand-text-light">Games</span></span>
+          </a>
+          <p class="footer-desc">La mejor tienda de videojuegos del Perú. Domina el juego con los mejores precios del mercado.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitch"><i class="bi bi-twitch"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Discord"><i class="bi bi-discord"></i></a>
+          </div>
+
+          <!-- Paleta de colores de marca: aplica las variables CSS de :root -->
+          <div class="brand-palette" aria-label="Paleta de colores de la marca">
+            <span class="swatch" style="background:#3BD952" title="Verde Neón #3BD952"></span>
+            <span class="swatch" style="background:#2B8C32" title="Verde Medio #2B8C32"></span>
+            <span class="swatch" style="background:#1C401E" title="Verde Oscuro #1C401E"></span>
+            <span class="swatch" style="background:#123119" title="Verde Profundo #123119"></span>
+            <span class="swatch" style="background:#08120B" title="Negro Verde #08120B"></span>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#catalogo">Todos los juegos</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#">Nuevos lanzamientos</a></li>
+            <li><a href="#">Próximos títulos</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Cuenta</h4>
+          <ul>
+            <li><a href="#">Mi perfil</a></li>
+            <li><a href="#">Mis compras</a></li>
+            <li><a href="#deseados">Lista de deseados</a></li>
+            <li><a href="#">Carrito</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Contáctanos</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4>Plataformas</h4>
+          <ul>
+            <li><a href="#">PC / Steam</a></li>
+            <li><a href="#">Xbox</a></li>
+            <li><a href="#">Nintendo</a></li>
+            <li><a href="#">Multiplataforma</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>© 2026 TREX Games. Todos los derechos reservados.</p>
+        <p>Hecho para la comunidad gamer del Perú 🦖</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav d-md-none" aria-label="Navegación móvil">
+    <a href="#inicio" class="bottom-nav-item active" data-target="inicio">
+      <i class="bi bi-house-fill"></i><span>Inicio</span>
+    </a>
+    <a href="#catalogo" class="bottom-nav-item" data-target="catalogo">
+      <i class="bi bi-grid-fill"></i><span>Catálogo</span>
+    </a>
+    <a href="#ofertas" class="bottom-nav-item" data-target="ofertas">
+      <i class="bi bi-tag-fill"></i><span>Ofertas</span>
+    </a>
+    <a href="#recomendaciones" class="bottom-nav-item" data-target="recomendaciones">
+      <i class="bi bi-star-fill"></i><span>Para ti</span>
+    </a>
+    <a href="#deseados" class="bottom-nav-item" data-target="deseados">
+      <i class="bi bi-heart-fill"></i><span>Deseos</span>
+    </a>
+  </nav>
+
+  <div class="trex-toast" id="trexToast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
